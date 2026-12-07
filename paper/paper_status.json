@@ -1,5 +1,5 @@
 {
-  "updated": "07-12-2026 10:11 AM Colombia",
+  "updated": "07-12-2026 10:15 AM Colombia",
   "version": "5.0.0",
   "engine": "PAPER_TRADING_ENGINE",
   "mode": "PAPER_ONLY_NO_REAL_ORDERS",
@@ -12,72 +12,72 @@
   "market": {
     "estado": "DÉBIL",
     "score": -8,
-    "spy20": -1.57,
-    "qqq20": -1.36,
+    "spy20": -1.68,
+    "qqq20": -1.56,
     "drivers": {
+      "QQQ": {
+        "ticker": "QQQ",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -1.56,
+        "mom5": -1.86
+      },
       "BTC-USD": {
         "ticker": "BTC-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -27.31,
-        "mom5": -19.87
-      },
-      "CL=F": {
-        "ticker": "CL=F",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -8.36,
-        "mom5": 1.02
+        "mom20": -27.21,
+        "mom5": -19.76
       },
       "SPY": {
         "ticker": "SPY",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -1.57,
-        "mom5": -1.26
-      },
-      "ETH-USD": {
-        "ticker": "ETH-USD",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -19.93,
-        "mom5": -11.26
+        "mom20": -1.68,
+        "mom5": -1.37
       },
       "XLE": {
         "ticker": "XLE",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 2.25,
-        "mom5": 1.26
+        "mom20": 2.22,
+        "mom5": 1.23
       },
-      "ARKK": {
-        "ticker": "ARKK",
+      "CL=F": {
+        "ticker": "CL=F",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -6.58,
-        "mom5": -1.36
+        "mom20": -8.42,
+        "mom5": 0.95
       },
       "SOXX": {
         "ticker": "SOXX",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -3.61,
-        "mom5": -4.58
+        "mom20": -3.46,
+        "mom5": -4.42
       },
-      "QQQ": {
-        "ticker": "QQQ",
+      "ARKK": {
+        "ticker": "ARKK",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -1.36,
-        "mom5": -1.67
+        "mom20": -6.71,
+        "mom5": -1.5
+      },
+      "ETH-USD": {
+        "ticker": "ETH-USD",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -19.99,
+        "mom5": -11.33
       }
     },
     "sectores": {
       "chips": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -2.48,
-        "detalle": "SOXX -3.61% · QQQ -1.36%",
+        "mom20_prom": -2.51,
+        "detalle": "SOXX -3.46% · QQQ -1.56%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -86,8 +86,8 @@
       "energia": {
         "estado": "NEUTRO",
         "score": 0,
-        "mom20_prom": -3.05,
-        "detalle": "XLE 2.25% · CL=F -8.36%",
+        "mom20_prom": -3.1,
+        "detalle": "XLE 2.22% · CL=F -8.42%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -96,8 +96,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -23.62,
-        "detalle": "BTC-USD -27.31% · ETH-USD -19.93%",
+        "mom20_prom": -23.6,
+        "detalle": "BTC-USD -27.21% · ETH-USD -19.99%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -106,8 +106,8 @@
       "tech_ia": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -3.17,
-        "detalle": "QQQ -1.36% · ARKK -6.58% · SPY -1.57%",
+        "mom20_prom": -3.32,
+        "detalle": "QQQ -1.56% · ARKK -6.71% · SPY -1.68%",
         "drivers": [
           "QQQ",
           "ARKK",
