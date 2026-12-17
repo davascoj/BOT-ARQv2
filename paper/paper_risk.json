@@ -1,76 +1,76 @@
 {
-  "updated": "17-12-2026 12:20 PM Colombia",
+  "updated": "17-12-2026 12:26 PM Colombia",
   "version": "5.0.0",
   "mode": "PAPER_TRADING_SIMULATED",
   "market_state": {
     "estado": "NEUTRO",
     "score": 0,
-    "spy20": -2.08,
+    "spy20": -2.05,
     "qqq20": 0.5,
     "drivers": {
       "ETH-USD": {
         "ticker": "ETH-USD",
         "estado": "NEUTRO",
         "score": 0,
-        "mom20": -10.04,
-        "mom5": 2.51
+        "mom20": -9.72,
+        "mom5": 2.87
       },
-      "SPY": {
-        "ticker": "SPY",
+      "CL=F": {
+        "ticker": "CL=F",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -2.08,
-        "mom5": 1.64
+        "mom20": -2.85,
+        "mom5": -1.25
       },
-      "XLE": {
-        "ticker": "XLE",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -4.42,
-        "mom5": -5.2
-      },
-      "BTC-USD": {
-        "ticker": "BTC-USD",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -23.0,
-        "mom5": -3.16
+      "SOXX": {
+        "ticker": "SOXX",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 3.13,
+        "mom5": 13.64
       },
       "QQQ": {
         "ticker": "QQQ",
         "estado": "POSITIVO",
         "score": 3,
         "mom20": 0.5,
-        "mom5": 4.77
+        "mom5": 4.78
       },
-      "SOXX": {
-        "ticker": "SOXX",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 3.18,
-        "mom5": 13.69
-      },
-      "CL=F": {
-        "ticker": "CL=F",
+      "SPY": {
+        "ticker": "SPY",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -2.69,
-        "mom5": -1.09
+        "mom20": -2.05,
+        "mom5": 1.67
       },
       "ARKK": {
         "ticker": "ARKK",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 4.33,
-        "mom5": 7.71
+        "mom20": 4.32,
+        "mom5": 7.7
+      },
+      "XLE": {
+        "ticker": "XLE",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -4.48,
+        "mom5": -5.25
+      },
+      "BTC-USD": {
+        "ticker": "BTC-USD",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -22.85,
+        "mom5": -2.97
       }
     },
     "sectores": {
       "chips": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 1.84,
-        "detalle": "SOXX 3.18% · QQQ 0.5%",
+        "mom20_prom": 1.81,
+        "detalle": "SOXX 3.13% · QQQ 0.5%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -79,8 +79,8 @@
       "energia": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -3.55,
-        "detalle": "XLE -4.42% · CL=F -2.69%",
+        "mom20_prom": -3.67,
+        "detalle": "XLE -4.48% · CL=F -2.85%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -89,8 +89,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -16.52,
-        "detalle": "BTC-USD -23.0% · ETH-USD -10.04%",
+        "mom20_prom": -16.29,
+        "detalle": "BTC-USD -22.85% · ETH-USD -9.72%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -100,7 +100,7 @@
         "estado": "NEUTRO",
         "score": 0,
         "mom20_prom": 0.92,
-        "detalle": "QQQ 0.5% · ARKK 4.33% · SPY -2.08%",
+        "detalle": "QQQ 0.5% · ARKK 4.32% · SPY -2.05%",
         "drivers": [
           "QQQ",
           "ARKK",
@@ -145,12 +145,12 @@
     "racha_max_ganadas": 6,
     "racha_max_perdidas": 19,
     "max_drawdown_pct": 22.20266425962577,
-    "drawdown_actual_pct": 19.208664374823584,
+    "drawdown_actual_pct": 19.202145614652245,
     "max_drawdown_usd": 1110.1332129812886,
-    "exposicion_abierta_usd": 3234.2149225090084,
-    "exposicion_abierta_pct": 80.0634102031395,
-    "riesgo_total_abierto_usd": 76.36067950789358,
-    "riesgo_total_abierto_pct": 1.890318532723894,
+    "exposicion_abierta_usd": 3234.541235777835,
+    "exposicion_abierta_pct": 80.06502797342601,
+    "riesgo_total_abierto_usd": 76.68736803697927,
+    "riesgo_total_abierto_pct": 1.8982525865411124,
     "operaciones_abiertas": 5,
     "max_operaciones_abiertas": 20,
     "denominator": "equity_neta_actual",
@@ -176,33 +176,37 @@
     "cagr_pct": null
   },
   "diagnostic_from_bot": {
-    "modo": "NORMAL",
-    "riesgo_sistema": "MEDIO",
+    "modo": "BLOQUEADO",
+    "riesgo_sistema": "ALTO",
     "alertas": [
+      "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
       "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
       "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps."
     ]
   },
   "warnings": [
+    "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
     "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
     "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps.",
-    "Exposición estimada supera el límite configurado."
+    "Exposición estimada supera el límite configurado.",
+    "Diagnóstico general marca riesgo ALTO.",
+    "Reglas operativas V4.5 en estado BLOQUEADO."
   ],
   "can_open_more_positions": false,
   "remaining_position_slots": 15,
-  "exposure_pct": 80.06,
-  "open_risk_pct": 1.89,
+  "exposure_pct": 80.07,
+  "open_risk_pct": 1.9,
   "operational_rules": {
     "version": "5.0.0",
-    "estado": "NORMAL",
-    "drawdown_pct": 19.208664374823584,
+    "estado": "BLOQUEADO",
+    "drawdown_pct": 19.202145614652245,
     "session_open": true,
-    "exposicion_abierta_pct": 80.0634102031395,
-    "riesgo_abierto_pct": 1.890318532723894,
+    "exposicion_abierta_pct": 80.06502797342601,
+    "riesgo_abierto_pct": 1.8982525865411124,
     "max_exposicion_total_pct": 80.0,
     "max_riesgo_total_abierto_pct": 10.0,
     "bloquear_entradas_drawdown_pct": 35.0,
-    "bloqueos_generados": 47,
-    "motivo_principal": "SIN BLOQUEO GLOBAL"
+    "bloqueos_generados": 46,
+    "motivo_principal": "Entradas bloqueadas: faltan cotizaciones actuales de cartera"
   }
 }
