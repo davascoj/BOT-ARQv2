@@ -1,87 +1,84 @@
 {
-  "updated": "18-12-2026 09:36 AM Colombia",
+  "updated": "18-12-2026 09:41 AM Colombia",
   "version": "5.0.0",
   "engine": "PAPER_TRADING_ENGINE",
   "mode": "PAPER_ONLY_NO_REAL_ORDERS",
   "health": "WARNING",
-  "warnings_count": 6,
+  "warnings_count": 3,
   "warnings": [
-    "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
     "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
     "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps.",
-    "Exposición estimada supera el límite configurado.",
-    "Diagnóstico general marca riesgo ALTO.",
-    "Reglas operativas V4.5 en estado BLOQUEADO."
+    "Exposición estimada supera el límite configurado."
   ],
   "market": {
     "estado": "NEUTRO +",
     "score": 4,
-    "spy20": 0.05,
-    "qqq20": 3.07,
+    "spy20": 0.13,
+    "qqq20": 3.26,
     "drivers": {
+      "SOXX": {
+        "ticker": "SOXX",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 6.05,
+        "mom5": 9.38
+      },
       "SPY": {
         "ticker": "SPY",
         "estado": "NEUTRO",
         "score": 0,
-        "mom20": 0.05,
-        "mom5": 1.55
+        "mom20": 0.13,
+        "mom5": 1.63
       },
       "BTC-USD": {
         "ticker": "BTC-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -25.37,
-        "mom5": -6.97
-      },
-      "SOXX": {
-        "ticker": "SOXX",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 5.69,
-        "mom5": 9.01
+        "mom20": -25.14,
+        "mom5": -6.68
       },
       "XLE": {
         "ticker": "XLE",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -2.54,
-        "mom5": 0.89
-      },
-      "CL=F": {
-        "ticker": "CL=F",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -2.7,
-        "mom5": 4.87
-      },
-      "QQQ": {
-        "ticker": "QQQ",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 3.07,
-        "mom5": 3.79
-      },
-      "ETH-USD": {
-        "ticker": "ETH-USD",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -12.52,
-        "mom5": -2.01
+        "mom20": -2.57,
+        "mom5": 0.86
       },
       "ARKK": {
         "ticker": "ARKK",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 9.04,
-        "mom5": 8.47
+        "mom20": 9.24,
+        "mom5": 8.67
+      },
+      "QQQ": {
+        "ticker": "QQQ",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 3.26,
+        "mom5": 3.99
+      },
+      "ETH-USD": {
+        "ticker": "ETH-USD",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -12.4,
+        "mom5": -1.89
+      },
+      "CL=F": {
+        "ticker": "CL=F",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -2.99,
+        "mom5": 4.56
       }
     },
     "sectores": {
       "chips": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 4.38,
-        "detalle": "SOXX 5.69% · QQQ 3.07%",
+        "mom20_prom": 4.65,
+        "detalle": "SOXX 6.05% · QQQ 3.26%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -90,8 +87,8 @@
       "energia": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -2.62,
-        "detalle": "XLE -2.54% · CL=F -2.7%",
+        "mom20_prom": -2.78,
+        "detalle": "XLE -2.57% · CL=F -2.99%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -100,8 +97,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -18.95,
-        "detalle": "BTC-USD -25.37% · ETH-USD -12.52%",
+        "mom20_prom": -18.77,
+        "detalle": "BTC-USD -25.14% · ETH-USD -12.4%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -110,8 +107,8 @@
       "tech_ia": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 4.05,
-        "detalle": "QQQ 3.07% · ARKK 9.04% · SPY 0.05%",
+        "mom20_prom": 4.21,
+        "detalle": "QQQ 3.26% · ARKK 9.24% · SPY 0.13%",
         "drivers": [
           "QQQ",
           "ARKK",
@@ -125,7 +122,7 @@
   "trades_closed": 331,
   "signals_available": 275,
   "broker_real_enabled": false,
-  "operational_mode": "BLOQUEADO",
+  "operational_mode": "NORMAL",
   "files": {
     "portfolio": "paper/paper_portfolio.json",
     "orders": "paper/paper_orders.json",
