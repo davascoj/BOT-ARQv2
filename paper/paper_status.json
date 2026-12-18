@@ -1,43 +1,33 @@
 {
-  "updated": "18-12-2026 10:46 AM Colombia",
+  "updated": "18-12-2026 10:51 AM Colombia",
   "version": "5.0.0",
   "engine": "PAPER_TRADING_ENGINE",
   "mode": "PAPER_ONLY_NO_REAL_ORDERS",
   "health": "WARNING",
-  "warnings_count": 5,
+  "warnings_count": 2,
   "warnings": [
-    "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
     "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
-    "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps.",
-    "Diagnóstico general marca riesgo ALTO.",
-    "Reglas operativas V4.5 en estado BLOQUEADO."
+    "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps."
   ],
   "market": {
     "estado": "NEUTRO +",
     "score": 4,
-    "spy20": 0.99,
-    "qqq20": 3.99,
+    "spy20": 1.13,
+    "qqq20": 4.16,
     "drivers": {
-      "ETH-USD": {
-        "ticker": "ETH-USD",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -10.43,
-        "mom5": 0.33
+      "SPY": {
+        "ticker": "SPY",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 1.13,
+        "mom5": 2.64
       },
       "QQQ": {
         "ticker": "QQQ",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 3.99,
-        "mom5": 4.71
-      },
-      "SOXX": {
-        "ticker": "SOXX",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 5.79,
-        "mom5": 9.12
+        "mom20": 4.16,
+        "mom5": 4.89
       },
       "CL=F": {
         "ticker": "CL=F",
@@ -50,37 +40,44 @@
         "ticker": "BTC-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -24.28,
-        "mom5": -5.6
+        "mom20": -24.05,
+        "mom5": -5.32
       },
-      "SPY": {
-        "ticker": "SPY",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 0.99,
-        "mom5": 2.5
-      },
-      "XLE": {
-        "ticker": "XLE",
+      "ETH-USD": {
+        "ticker": "ETH-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -1.81,
-        "mom5": 1.65
+        "mom20": -9.95,
+        "mom5": 0.86
       },
       "ARKK": {
         "ticker": "ARKK",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 10.1,
-        "mom5": 9.53
+        "mom20": 10.36,
+        "mom5": 9.78
+      },
+      "SOXX": {
+        "ticker": "SOXX",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 5.97,
+        "mom5": 9.3
+      },
+      "XLE": {
+        "ticker": "XLE",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -1.8,
+        "mom5": 1.66
       }
     },
     "sectores": {
       "chips": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 4.89,
-        "detalle": "SOXX 5.79% · QQQ 3.99%",
+        "mom20_prom": 5.06,
+        "detalle": "SOXX 5.97% · QQQ 4.16%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -90,7 +87,7 @@
         "estado": "NO ACOMPAÑA",
         "score": -8,
         "mom20_prom": -1.98,
-        "detalle": "XLE -1.81% · CL=F -2.15%",
+        "detalle": "XLE -1.8% · CL=F -2.15%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -99,8 +96,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -17.36,
-        "detalle": "BTC-USD -24.28% · ETH-USD -10.43%",
+        "mom20_prom": -17.0,
+        "detalle": "BTC-USD -24.05% · ETH-USD -9.95%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -109,8 +106,8 @@
       "tech_ia": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 5.03,
-        "detalle": "QQQ 3.99% · ARKK 10.1% · SPY 0.99%",
+        "mom20_prom": 5.22,
+        "detalle": "QQQ 4.16% · ARKK 10.36% · SPY 1.13%",
         "drivers": [
           "QQQ",
           "ARKK",
@@ -124,7 +121,7 @@
   "trades_closed": 332,
   "signals_available": 275,
   "broker_real_enabled": false,
-  "operational_mode": "BLOQUEADO",
+  "operational_mode": "NORMAL",
   "files": {
     "portfolio": "paper/paper_portfolio.json",
     "orders": "paper/paper_orders.json",
