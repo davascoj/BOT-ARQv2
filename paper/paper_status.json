@@ -1,87 +1,84 @@
 {
-  "updated": "23-12-2026 11:51 AM Colombia",
+  "updated": "23-12-2026 11:55 AM Colombia",
   "version": "5.0.0",
   "engine": "PAPER_TRADING_ENGINE",
   "mode": "PAPER_ONLY_NO_REAL_ORDERS",
   "health": "WARNING",
-  "warnings_count": 6,
+  "warnings_count": 3,
   "warnings": [
-    "TM: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
     "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
     "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps.",
-    "Exposición estimada supera el límite configurado.",
-    "Diagnóstico general marca riesgo ALTO.",
-    "Reglas operativas V4.5 en estado BLOQUEADO."
+    "Exposición estimada supera el límite configurado."
   ],
   "market": {
     "estado": "NEUTRO +",
     "score": 4,
-    "spy20": 1.31,
-    "qqq20": 3.3,
+    "spy20": 1.35,
+    "qqq20": 3.35,
     "drivers": {
+      "SOXX": {
+        "ticker": "SOXX",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 0.11,
+        "mom5": 9.16
+      },
       "CL=F": {
         "ticker": "CL=F",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -0.79,
-        "mom5": 3.91
+        "mom20": -0.74,
+        "mom5": 3.96
       },
       "QQQ": {
         "ticker": "QQQ",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 3.3,
-        "mom5": 7.34
-      },
-      "SPY": {
-        "ticker": "SPY",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 1.31,
-        "mom5": 6.27
+        "mom20": 3.35,
+        "mom5": 7.39
       },
       "ETH-USD": {
         "ticker": "ETH-USD",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -6.5,
-        "mom5": -0.56
-      },
-      "SOXX": {
-        "ticker": "SOXX",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 0.02,
-        "mom5": 9.06
-      },
-      "ARKK": {
-        "ticker": "ARKK",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 9.63,
-        "mom5": 9.5
+        "mom20": -6.65,
+        "mom5": -0.73
       },
       "XLE": {
         "ticker": "XLE",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 3.57,
-        "mom5": 8.86
+        "mom20": 3.58,
+        "mom5": 8.88
+      },
+      "SPY": {
+        "ticker": "SPY",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 1.35,
+        "mom5": 6.31
+      },
+      "ARKK": {
+        "ticker": "ARKK",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 9.5,
+        "mom5": 9.37
       },
       "BTC-USD": {
         "ticker": "BTC-USD",
         "estado": "NEUTRO",
         "score": 0,
-        "mom20": -11.15,
-        "mom5": 2.57
+        "mom20": -11.31,
+        "mom5": 2.39
       }
     },
     "sectores": {
       "chips": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 1.66,
-        "detalle": "SOXX 0.02% · QQQ 3.3%",
+        "mom20_prom": 1.73,
+        "detalle": "SOXX 0.11% · QQQ 3.35%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -90,8 +87,8 @@
       "energia": {
         "estado": "NEUTRO",
         "score": 0,
-        "mom20_prom": 1.39,
-        "detalle": "XLE 3.57% · CL=F -0.79%",
+        "mom20_prom": 1.42,
+        "detalle": "XLE 3.58% · CL=F -0.74%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -100,8 +97,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -8.82,
-        "detalle": "BTC-USD -11.15% · ETH-USD -6.5%",
+        "mom20_prom": -8.98,
+        "detalle": "BTC-USD -11.31% · ETH-USD -6.65%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -110,8 +107,8 @@
       "tech_ia": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 4.75,
-        "detalle": "QQQ 3.3% · ARKK 9.63% · SPY 1.31%",
+        "mom20_prom": 4.73,
+        "detalle": "QQQ 3.35% · ARKK 9.5% · SPY 1.35%",
         "drivers": [
           "QQQ",
           "ARKK",
@@ -125,7 +122,7 @@
   "trades_closed": 340,
   "signals_available": 275,
   "broker_real_enabled": false,
-  "operational_mode": "BLOQUEADO",
+  "operational_mode": "NORMAL",
   "files": {
     "portfolio": "paper/paper_portfolio.json",
     "orders": "paper/paper_orders.json",
