@@ -1,47 +1,19 @@
 {
-  "updated": "23-12-2026 02:56 PM Colombia",
+  "updated": "23-12-2026 03:01 PM Colombia",
   "version": "5.0.0",
   "mode": "PAPER_TRADING_SIMULATED",
   "market_state": {
     "estado": "NEUTRO +",
     "score": 4,
-    "spy20": 1.78,
-    "qqq20": 3.84,
+    "spy20": 1.79,
+    "qqq20": 3.89,
     "drivers": {
-      "QQQ": {
-        "ticker": "QQQ",
+      "XLE": {
+        "ticker": "XLE",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 3.84,
-        "mom5": 7.9
-      },
-      "BTC-USD": {
-        "ticker": "BTC-USD",
-        "estado": "NEUTRO",
-        "score": 0,
-        "mom20": -10.78,
-        "mom5": 3.0
-      },
-      "ARKK": {
-        "ticker": "ARKK",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 10.31,
-        "mom5": 10.18
-      },
-      "ETH-USD": {
-        "ticker": "ETH-USD",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -6.08,
-        "mom5": -0.12
-      },
-      "SPY": {
-        "ticker": "SPY",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 1.78,
-        "mom5": 6.76
+        "mom20": 3.38,
+        "mom5": 8.66
       },
       "CL=F": {
         "ticker": "CL=F",
@@ -50,27 +22,55 @@
         "mom20": -0.89,
         "mom5": 3.8
       },
-      "XLE": {
-        "ticker": "XLE",
+      "ETH-USD": {
+        "ticker": "ETH-USD",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -6.03,
+        "mom5": -0.06
+      },
+      "BTC-USD": {
+        "ticker": "BTC-USD",
+        "estado": "NEUTRO",
+        "score": 0,
+        "mom20": -10.8,
+        "mom5": 2.98
+      },
+      "QQQ": {
+        "ticker": "QQQ",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 3.46,
-        "mom5": 8.74
+        "mom20": 3.89,
+        "mom5": 7.95
       },
       "SOXX": {
         "ticker": "SOXX",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 1.15,
-        "mom5": 10.3
+        "mom20": 1.3,
+        "mom5": 10.46
+      },
+      "ARKK": {
+        "ticker": "ARKK",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 10.28,
+        "mom5": 10.15
+      },
+      "SPY": {
+        "ticker": "SPY",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 1.79,
+        "mom5": 6.78
       }
     },
     "sectores": {
       "chips": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 2.5,
-        "detalle": "SOXX 1.15% · QQQ 3.84%",
+        "mom20_prom": 2.6,
+        "detalle": "SOXX 1.3% · QQQ 3.89%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -79,8 +79,8 @@
       "energia": {
         "estado": "NEUTRO",
         "score": 0,
-        "mom20_prom": 1.28,
-        "detalle": "XLE 3.46% · CL=F -0.89%",
+        "mom20_prom": 1.24,
+        "detalle": "XLE 3.38% · CL=F -0.89%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -89,8 +89,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -8.43,
-        "detalle": "BTC-USD -10.78% · ETH-USD -6.08%",
+        "mom20_prom": -8.42,
+        "detalle": "BTC-USD -10.8% · ETH-USD -6.03%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -99,8 +99,8 @@
       "tech_ia": {
         "estado": "NEUTRO +",
         "score": 3,
-        "mom20_prom": 5.31,
-        "detalle": "QQQ 3.84% · ARKK 10.31% · SPY 1.78%",
+        "mom20_prom": 5.32,
+        "detalle": "QQQ 3.89% · ARKK 10.28% · SPY 1.79%",
         "drivers": [
           "QQQ",
           "ARKK",
@@ -145,12 +145,12 @@
     "racha_max_ganadas": 6,
     "racha_max_perdidas": 19,
     "max_drawdown_pct": 22.20266425962577,
-    "drawdown_actual_pct": 18.993193986507247,
+    "drawdown_actual_pct": 19.00942349497545,
     "max_drawdown_usd": 1110.1332129812886,
-    "exposicion_abierta_usd": 3242.5187952841848,
-    "exposicion_abierta_pct": 80.05546582700967,
-    "riesgo_total_abierto_usd": 82.39368249266191,
-    "riesgo_total_abierto_pct": 2.0342409865891553,
+    "exposicion_abierta_usd": 3241.706385589626,
+    "exposicion_abierta_pct": 80.05144611826573,
+    "riesgo_total_abierto_usd": 81.58033852695416,
+    "riesgo_total_abierto_pct": 2.014563719567869,
     "operaciones_abiertas": 5,
     "max_operaciones_abiertas": 20,
     "denominator": "equity_neta_actual",
@@ -176,33 +176,39 @@
     "cagr_pct": null
   },
   "diagnostic_from_bot": {
-    "modo": "NORMAL",
-    "riesgo_sistema": "MEDIO",
+    "modo": "BLOQUEADO",
+    "riesgo_sistema": "ALTO",
     "alertas": [
+      "TM: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
+      "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
       "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
       "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps."
     ]
   },
   "warnings": [
+    "TM: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
+    "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
     "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
     "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps.",
-    "Exposición estimada supera el límite configurado."
+    "Exposición estimada supera el límite configurado.",
+    "Diagnóstico general marca riesgo ALTO.",
+    "Reglas operativas V4.5 en estado BLOQUEADO."
   ],
   "can_open_more_positions": false,
   "remaining_position_slots": 15,
-  "exposure_pct": 80.06,
-  "open_risk_pct": 2.03,
+  "exposure_pct": 80.05,
+  "open_risk_pct": 2.01,
   "operational_rules": {
     "version": "5.0.0",
-    "estado": "NORMAL",
-    "drawdown_pct": 18.993193986507247,
+    "estado": "BLOQUEADO",
+    "drawdown_pct": 19.00942349497545,
     "session_open": true,
-    "exposicion_abierta_pct": 80.05546582700967,
-    "riesgo_abierto_pct": 2.0342409865891553,
+    "exposicion_abierta_pct": 80.05144611826573,
+    "riesgo_abierto_pct": 2.014563719567869,
     "max_exposicion_total_pct": 80.0,
     "max_riesgo_total_abierto_pct": 10.0,
     "bloquear_entradas_drawdown_pct": 35.0,
     "bloqueos_generados": 86,
-    "motivo_principal": "SIN BLOQUEO GLOBAL"
+    "motivo_principal": "Entradas bloqueadas: faltan cotizaciones actuales de cartera"
   }
 }
