@@ -1,76 +1,76 @@
 {
-  "updated": "29-12-2026 12:31 PM Colombia",
+  "updated": "29-12-2026 12:36 PM Colombia",
   "version": "5.0.0",
   "mode": "PAPER_TRADING_SIMULATED",
   "market_state": {
     "estado": "NEUTRO +",
     "score": 4,
-    "spy20": 0.71,
-    "qqq20": 2.89,
+    "spy20": 0.73,
+    "qqq20": 2.91,
     "drivers": {
-      "SPY": {
-        "ticker": "SPY",
+      "XLE": {
+        "ticker": "XLE",
         "estado": "POSITIVO",
         "score": 3,
-        "mom20": 0.71,
-        "mom5": 0.59
-      },
-      "QQQ": {
-        "ticker": "QQQ",
-        "estado": "NEUTRO",
-        "score": 0,
-        "mom20": 2.89,
-        "mom5": -0.3
+        "mom20": 1.95,
+        "mom5": 4.07
       },
       "ETH-USD": {
         "ticker": "ETH-USD",
         "estado": "NEUTRO",
         "score": 0,
-        "mom20": 2.14,
-        "mom5": -1.16
+        "mom20": 2.09,
+        "mom5": -1.21
+      },
+      "QQQ": {
+        "ticker": "QQQ",
+        "estado": "NEUTRO",
+        "score": 0,
+        "mom20": 2.91,
+        "mom5": -0.27
+      },
+      "SPY": {
+        "ticker": "SPY",
+        "estado": "POSITIVO",
+        "score": 3,
+        "mom20": 0.73,
+        "mom5": 0.6
       },
       "ARKK": {
         "ticker": "ARKK",
         "estado": "NEUTRO",
         "score": 0,
-        "mom20": 6.49,
-        "mom5": -1.79
-      },
-      "SOXX": {
-        "ticker": "SOXX",
-        "estado": "NEUTRO",
-        "score": 0,
-        "mom20": 2.01,
-        "mom5": -4.78
-      },
-      "BTC-USD": {
-        "ticker": "BTC-USD",
-        "estado": "DÉBIL",
-        "score": -6,
-        "mom20": -4.52,
-        "mom5": -2.13
-      },
-      "XLE": {
-        "ticker": "XLE",
-        "estado": "POSITIVO",
-        "score": 3,
-        "mom20": 1.94,
-        "mom5": 4.05
+        "mom20": 6.44,
+        "mom5": -1.84
       },
       "CL=F": {
         "ticker": "CL=F",
         "estado": "DÉBIL",
         "score": -6,
-        "mom20": -3.9,
-        "mom5": -3.36
+        "mom20": -3.71,
+        "mom5": -3.17
+      },
+      "BTC-USD": {
+        "ticker": "BTC-USD",
+        "estado": "DÉBIL",
+        "score": -6,
+        "mom20": -4.49,
+        "mom5": -2.09
+      },
+      "SOXX": {
+        "ticker": "SOXX",
+        "estado": "NEUTRO",
+        "score": 0,
+        "mom20": 2.11,
+        "mom5": -4.68
       }
     },
     "sectores": {
       "chips": {
         "estado": "NEUTRO",
         "score": 0,
-        "mom20_prom": 2.45,
-        "detalle": "SOXX 2.01% · QQQ 2.89%",
+        "mom20_prom": 2.51,
+        "detalle": "SOXX 2.11% · QQQ 2.91%",
         "drivers": [
           "SOXX",
           "QQQ"
@@ -79,8 +79,8 @@
       "energia": {
         "estado": "NEUTRO",
         "score": 0,
-        "mom20_prom": -0.98,
-        "detalle": "XLE 1.94% · CL=F -3.9%",
+        "mom20_prom": -0.88,
+        "detalle": "XLE 1.95% · CL=F -3.71%",
         "drivers": [
           "XLE",
           "CL=F"
@@ -89,8 +89,8 @@
       "cripto": {
         "estado": "NO ACOMPAÑA",
         "score": -8,
-        "mom20_prom": -1.19,
-        "detalle": "BTC-USD -4.52% · ETH-USD 2.14%",
+        "mom20_prom": -1.2,
+        "detalle": "BTC-USD -4.49% · ETH-USD 2.09%",
         "drivers": [
           "BTC-USD",
           "ETH-USD"
@@ -100,7 +100,7 @@
         "estado": "NEUTRO +",
         "score": 3,
         "mom20_prom": 3.36,
-        "detalle": "QQQ 2.89% · ARKK 6.49% · SPY 0.71%",
+        "detalle": "QQQ 2.91% · ARKK 6.44% · SPY 0.73%",
         "drivers": [
           "QQQ",
           "ARKK",
@@ -145,12 +145,12 @@
     "racha_max_ganadas": 6,
     "racha_max_perdidas": 19,
     "max_drawdown_pct": 22.20266425962577,
-    "drawdown_actual_pct": 20.63950077325975,
+    "drawdown_actual_pct": 20.651450081062166,
     "max_drawdown_usd": 1110.1332129812886,
-    "exposicion_abierta_usd": 3167.139179720964,
-    "exposicion_abierta_pct": 79.81651351945646,
-    "riesgo_total_abierto_usd": 35.7623160072429,
-    "riesgo_total_abierto_pct": 0.9012623750026239,
+    "exposicion_abierta_usd": 3166.5410264545867,
+    "exposicion_abierta_pct": 79.81345669680195,
+    "riesgo_total_abierto_usd": 35.163474864609185,
+    "riesgo_total_abierto_pct": 0.8863041580604071,
     "operaciones_abiertas": 5,
     "max_operaciones_abiertas": 20,
     "denominator": "equity_neta_actual",
@@ -179,13 +179,13 @@
     "modo": "BLOQUEADO",
     "riesgo_sistema": "ALTO",
     "alertas": [
-      "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
+      "LI: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
       "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
       "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps."
     ]
   },
   "warnings": [
-    "ROBO: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
+    "LI: sin cotización reciente; no se ejecuta y se bloquean nuevas entradas.",
     "Historial anterior a V5 no reconciliado; el saldo heredado no está certificado.",
     "No se vende el día de compra. El stop no limita pérdidas overnight ni gaps.",
     "Diagnóstico general marca riesgo ALTO.",
@@ -193,19 +193,19 @@
   ],
   "can_open_more_positions": false,
   "remaining_position_slots": 15,
-  "exposure_pct": 79.82,
-  "open_risk_pct": 0.9,
+  "exposure_pct": 79.81,
+  "open_risk_pct": 0.89,
   "operational_rules": {
     "version": "5.0.0",
     "estado": "BLOQUEADO",
-    "drawdown_pct": 20.63950077325975,
+    "drawdown_pct": 20.651450081062166,
     "session_open": true,
-    "exposicion_abierta_pct": 79.81651351945646,
-    "riesgo_abierto_pct": 0.9012623750026239,
+    "exposicion_abierta_pct": 79.81345669680195,
+    "riesgo_abierto_pct": 0.8863041580604071,
     "max_exposicion_total_pct": 80.0,
     "max_riesgo_total_abierto_pct": 10.0,
     "bloquear_entradas_drawdown_pct": 35.0,
-    "bloqueos_generados": 115,
+    "bloqueos_generados": 114,
     "motivo_principal": "Entradas bloqueadas: faltan cotizaciones actuales de cartera"
   }
 }
